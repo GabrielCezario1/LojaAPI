@@ -3,7 +3,7 @@
 > Projeto desenvolvido durante o **Módulo 4: O Balcão (Web API)** do curso de Desenvolvimento Backend.
 
 ## 📖 Sobre o Projeto
-
+ 
 O **LojaAPI** é a evolução do antigo sistema de console. Agora, a lógica de negócios foi exposta através de uma **API RESTful** construída com **.NET 8**.
 
 O objetivo deste projeto é permitir que sistemas externos (como sites, aplicativos móveis ou postman) se comuniquem com o banco de dados da loja através do protocolo HTTP, utilizando o padrão JSON.
